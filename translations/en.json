@@ -1,0 +1,42 @@
+{
+    "homeScreen": {
+        "title": "Home",
+        "main.title": "Main",
+        "createTask": {
+            "title": "Create a new task",
+            "titleInput": "Task title",
+            "titleInputPlaceholder": "Enter your task name here",
+            "description": "Add task description",
+            "descriptionInputPlaceholder": "Enter your task description here",
+            "selectDate": "Select date",
+            "selectTime": "Select time",
+            "priority": {
+                "title": "Priority",
+                "low": "Low",
+                "medium": "Middle",
+                "high": "High"
+            },
+            "submitButton": "Create Task",
+            "errors": {
+                "titleRequired": "Title is required",
+                "titleMaxLength": "Title must be 100 characters of less",
+                "descriptionMaxLength": "Description must be 500 characters or less",
+                "dateTimeRequired": "Date and time are required",
+                "priorityRequired": "Priority is required"
+            }
+        }
+    },
+    "profileScreen": {
+        "title": "Profile"
+    },
+    "pomodoroTimerScreen": {
+        "title": "Pomodoro",
+        "descriptionTitle": "How to use the Pomodoro Technique",
+        "point1": "Choose your task. Decide what you will work on.",
+        "point2": "Set the timer",
+        "point3": "Work. Focus on the task for the entire time, avoiding distractions.",
+        "point4": "Take a short break. When the timer is out of time, take a 3–5 minute break to rest and recharge.",
+        "point5": "Repeat. Continue this cycle. After four pomodoros, take a longer break of 15–30 minutes."
+
+    }
+}
